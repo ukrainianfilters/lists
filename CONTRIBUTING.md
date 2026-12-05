@@ -1,3 +1,7 @@
+<p align="right">
+  <a href="CONTRIBUTING.en.md">English</a> | <b>Українська</b>
+</p>
+
 # Співпраця
 
 ## Стандарти упорядкування списків
