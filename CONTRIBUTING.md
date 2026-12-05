@@ -1,22 +1,26 @@
-# Співпраця
+<p align="right">
+  <b>English</b> | <a href="CONTRIBUTING.md">Українська</a>
+</p>
 
-## Стандарти упорядкування списків
+# Contributing
 
-1. Кожне правило має додаватися до відповідного тематичного блоку конкретного списку фільтрів (наприклад, Advertising Networks, Scripts, General Rules тощо).
+## List Organization Standards
 
-2. Правила мають бути відсортовані за зростанням (ascending order) в межах відповідного тематичного блоку, до якого вони додаються.
+1. Each rule must be added to the appropriate thematic block of a specific filter list (e.g., Advertising Networks, Scripts, General Rules, etc.).
 
-3. Якщо зміни вносяться до вже створених правил, що містять перелік доменів, розділених символами `,` або `|`, такий перелік доменів має бути відсортований за зростанням (ascending order) після додавання нового домену (доменів).
+2. Rules must be sorted in ascending order within the respective thematic block to which they are added.
 
-## Правила винятків (Exception rules)
+3. If changes are made to existing rules that contain a list of domains separated by `,` or `|` characters, such a list of domains must be sorted in ascending order after adding the new domain(s).
 
-Наша команда приділяє особливу увагу створенню правил фільтрації, щоб забезпечити якісний та безпечний досвід для користувачів. У процесі розробки цих правил ми враховуємо важливість соціальної відповідальності та підтримки благодійних ініціатив.
+## Exception Rules
 
-З метою підтримки благодійних організацій та перевірених зборів на потреби Сил оборони України, ми [створюємо виключення](https://mastodon.online/@serhiyguryev/112954189339094220) для банерів, які рекламують ці ініціативи. Це дозволяє нам не лише зберегти важливу інформацію для користувачів, але й сприяти збору коштів на благодійні цілі. Ми віримо, що такі виключення допоможуть підвищити обізнаність про важливі соціальні проєкти та забезпечать підтримку тим, хто цього потребує.
+Our team pays special attention to creating filtering rules to ensure a high-quality and safe experience for users. In the process of developing these rules, we consider the importance of social responsibility and support for charitable initiatives.
 
-## Пісочниця
+In order to support charitable organizations and verified fundraisers for the needs of the Defense Forces of Ukraine, we [create exceptions](https://mastodon.online/@serhiyguryev/112954189339094220) for banners that advertise these initiatives. This allows us not only to preserve important information for users, but also to promote fundraising for charitable causes. We believe that such exceptions will help raise awareness of important social projects and provide support to those who need it.
 
-Якщо ви створили правила фільтрації та бажаєте, щоб вони були додані до списків з відповідними фільтрами, але ви не хочете витрачати свій час на сортування або не знаєте до якого тематичного блоку додати ваші правила, ви можете використати пісочницю:
+## Sandbox
 
-1. Створити [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/about-forks) репозиторію [пісочниці](https://github.com/ukrainianfilters/sandbox) та додати правила до файлів (списків) з відповідними фільтрами: `ads.txt`, `annoyances.txt` або `privacy.txt`, що містяться в окремих директоріях
-2. Створити [pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests) (після проходження тестування, ваші правила будуть додані безпосередньо мейнтейнерами проєкту із зазначенням авторства)
+If you have created filtering rules and want them added to the respective filter lists, but you do not want to spend time sorting them or do not know which thematic block to add your rules to, you can use the sandbox:
+
+1. Create a [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/about-forks) of the [sandbox](https://github.com/ukrainianfilters/sandbox) repository and add the rules to the files (lists) with the corresponding filters: `ads.txt`, `annoyances.txt`, or `privacy.txt`, located in separate directories
+2. Create a [pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests) (after passing testing, your rules will be added directly by the project maintainers with attribution)
