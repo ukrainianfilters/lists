@@ -99,7 +99,7 @@ If you find websites missing filtering rules (you see ads, annoying elements, tr
 
 ## Contributing
 
-If you have created filtering rules and want them added to the respective filter lists, please review the [list contribution standards](https://github.com/ukrainianfilters/lists/blob/main/CONTRIBUTING.md) and the project's sandbox workflow.
+If you have created filtering rules and want them added to the respective filter lists, please review the [list contribution standards](https://github.com/ukrainianfilters/lists/blob/main/CONTRIBUTING.en.md) and the project's sandbox workflow.
 
 ## License
 
