@@ -1,3 +1,7 @@
+<p align="right">
+  <a href="README.en.md">English</a> | <b>Українська</b>
+</p>
+
 ![Project Banner](./assets/banners/banner_github.png)
 
 # Ukrainian Ad & Privacy Filters
