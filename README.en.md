@@ -20,7 +20,7 @@ These filter lists, managed by Russians, were for a long time the only available
 
 ## Combined Filter Lists
 
-**Ukrainian Ad & Privacy Filters** — a combined filter list (Ads + Privacy + Annoyances) designed to remove ads and annoying elements from Ukrainian websites, block trackers, malicious scripts, and dangerous web resources:
+**Ukrainian Ad & Privacy Filters**: a combined filter list (Ads + Privacy + Annoyances) designed to remove ads and annoying elements from Ukrainian websites, block trackers, malicious scripts, and dangerous web resources:
 ```
 https://cdn.jsdelivr.net/gh/ukrainianfilters/lists@main/combined/combined.txt
 ```
@@ -29,24 +29,24 @@ https://cdn.jsdelivr.net/gh/ukrainianfilters/lists@main/combined/combined.txt
 
 The filter lists below are already included in the combined `Ukrainian Ad & Privacy Filters` list. However, if for some reason you want to use only individual lists, you can install them separately.
 
-**Ukrainian Ad Filter** — removes ads from Ukrainian websites:
+**Ukrainian Ad Filter**: removes ads from Ukrainian websites:
 ```
 https://cdn.jsdelivr.net/gh/ukrainianfilters/lists@main/ads/ads.txt
 ```
 
-**Ukrainian Privacy Filter** — blocks trackers and malicious scripts, reducing the ability of third parties to track your online behavior:
+**Ukrainian Privacy Filter**: blocks trackers and malicious scripts, reducing the ability of third parties to track your online behavior:
 ```
 https://cdn.jsdelivr.net/gh/ukrainianfilters/lists@main/privacy/privacy.txt
 ```
 
-**Ukrainian Annoyance Filter** — blocks annoying elements (cookie notices, pop-ups, banners, etc.):
+**Ukrainian Annoyance Filter**: blocks annoying elements (cookie notices, pop-ups, banners, etc.):
 ```
 https://cdn.jsdelivr.net/gh/ukrainianfilters/lists@main/annoyances/annoyances.txt
 ```
 
 ## Extended Filter Lists
 
-**Ukrainian Ad & Privacy Filters: Comments** — removes comments from Ukrainian websites along with trackers embedded in popular commenting systems like disqus.com, ensuring privacy, reducing the risk of phishing links, and protecting against toxic content (trolling, disinformation, etc.):
+**Ukrainian Ad & Privacy Filters: Comments**: removes comments from Ukrainian websites along with trackers embedded in popular commenting systems like disqus.com, ensuring privacy, reducing the risk of phishing links, and protecting against toxic content (trolling, disinformation, etc.):
 ```
 https://cdn.jsdelivr.net/gh/ukrainianfilters/lists@main/extended/comments.txt
 ```
